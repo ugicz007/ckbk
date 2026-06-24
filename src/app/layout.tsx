@@ -15,6 +15,14 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "ckbk | Chytrá online kuchařka",
   description: "Moderní minimalistická kuchařka s AI asistentem, OCR z fotek, importem z URL a sémantickým vyhledáváním v receptech.",
+  icons: {
+    icon: [
+      { url: "/cookbook-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      { url: "/cookbook-180.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
 };
 
 export default function RootLayout({
